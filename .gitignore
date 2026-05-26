@@ -1,0 +1,64 @@
+## Ignore Visual Studio Temporary Files and Build Results
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache directory
+.vs/
+
+# SQLite databases (like app.db)
+*.db
+*.db-shm
+*.db-wal
+
+# SQL Server files
+*.mdf
+*.ldf
+*.sdf
+
+# Web publishing / deployment packages
+*.publish.xml
+*.pubxml
+*.pubxml.user
+
+# Rider/Resharper/JetBrains files
+.idea/
+*.sln.iml
+*.idea.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/code-workspace
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

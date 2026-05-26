@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Crear/Editar";
+}
+
+@model Gasto
+
+<div class="text-center">
+    <h1 class="display-4">Crear o editar un gasto</h1>
+
+    <form asp-action="CreaEditarGastoForm" method="post" asp-controller="Home">
+       <label hidden>Id</label>
+       <input hidden type="number" placeholder="0"   class="form-control" asp-for="id"/>
+       <label class="mt-4">Valor $: </label>
+       <input type="number" placeholder="00.00" step="0.01" class="form-control" asp-for="valor" />
+       <label class="mt-4">Descripcion</label>
+       <input type="text" class="form-control" asp-for="descripcion" 
+       placeholder="Añade una descripcion" />
+
+       <button class="btn btn-primary mt-4" type="submit">Enviar</button>
+   
+   </form>
+
+</div>

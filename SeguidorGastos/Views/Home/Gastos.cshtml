@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Gastos";
+}
+
+
+@model List<Gasto>
+
+<div class="text-center">
+    <h1 class="display-4 ">Gastos</h1>
+
+    <table class="table">
+        <thead>
+            <tr>
+                
+                <td>
+                    Valor
+                </td>
+                <td>
+                    Descripcion
+                </td>
+                <td>
+                    Opciones
+                </td>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                foreach(var gasto in Model)
+                {
+                <tr>
+                        
+                        <td>
+                            @gasto.valor
+                        </td>
+                        <td>
+                            @gasto.descripcion
+                        </td>
+                        <td>
+                            <a asp-action="EditarCrearGasto" class="btn btn-warning" asp-route-id="@gasto.id">Editar</a>
+                            <a asp-action="EliminarGasto" class="btn btn-danger" asp-route-id="@gasto.id">Eliminar</a>
+                        </td>
+                </tr>
+                }
+            }
+        </tbody>
+
+    </table>
+</div>
